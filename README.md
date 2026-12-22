@@ -18,18 +18,12 @@
 
 ### 👩‍💻 About Me
 
-```yaml
-name: Mousumi Routray
-role: DevOps & Cloud Engineer | Python Full Stack Developer
-location: Surat, Gujarat, India 🇮🇳
-expertise:
-  - Cloud Architecture & Provisioning (AWS, Terraform)
-  - Configuration Management & Automation (Ansible, Linux RHEL)
-  - CI/CD Pipelines & Version Control (Jenkins, Git, GitHub)
-  - Containerization & Orchestration (Docker, Kubernetes)
-  - Backend & REST API Development (Python, Django, FastAPI)
-current_focus: Building scalable, automated, and fault-tolerant cloud infrastructure 🚀
-```
+- ☁️ **Cloud & Infrastructure:** Building scalable cloud architectures on **AWS** and automating infrastructure using **Terraform**.
+- ⚙️ **CI/CD & Automation:** Automating deployments and server configurations with **Jenkins** and **Ansible**.
+- 🐳 **Containerization:** Packaging and orchestrating applications using **Docker** and **Kubernetes**.
+- 🐧 **System Administration:** Managing servers, networking, and shell scripting in **Linux (RHEL)**.
+- 🐍 **Backend Development:** Developing RESTful APIs using **Python, Django, and FastAPI**.
+
 
 ---
 
