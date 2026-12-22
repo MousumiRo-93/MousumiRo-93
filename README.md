@@ -4,7 +4,7 @@
 ### 🚀 DevOps & Cloud Engineer | Python Full Stack Developer
 📍 **Surat, India** | ☁️ **AWS** • 🐧 **Linux** • 🐳 **Docker** • ☸️ **Kubernetes** • 🏗️ **Terraform** • ⚙️ **Ansible** • 🔄 **Jenkins** • 🐍 **Python**
 
-[![GitHub](https://github.com)](https://github.com) • **Email:** `mousumi.routray29@gmail.com`
+🔗 **[GitHub Profile](https://github.com)** • 📧 **Email:** `mousumi.routray29@gmail.com`
 
 </div>
 
@@ -23,7 +23,6 @@
 - 🐳 **Containerization:** Packaging and orchestrating applications using **Docker** and **Kubernetes**.
 - 🐧 **System Administration:** Managing servers, networking, and shell scripting in **Linux (RHEL)**.
 - 🐍 **Backend Development:** Developing RESTful APIs using **Python, Django, and FastAPI**.
-
 
 ---
 
@@ -66,7 +65,7 @@
 <div align="center">
 
 ### 📫 Let's Connect!
-**GitHub:** [https://github.com](https://github.com) | **Email:** `mousumi.routray29@gmail.com`
+🔗 **GitHub:** [https://github.com](https://github.com) | 📧 **Email:** `mousumi.routray29@gmail.com`
 
 **✨ Learning Every Day | Automating Every Day | Growing Every Day ✨**
 
