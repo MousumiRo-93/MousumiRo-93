@@ -1,13 +1,20 @@
+<!-- Top Wave Banner -->
+<img width="100%" src="https://vercel.app" />
+
 <div align="center">
 
-<img width="100%" src="https://vercel.app" />
+<!-- Animated Typing Text -->
+<a href="https://github.com">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</a>
 
 <br/>
 
+<!-- Social Connect Badges -->
 <a href="https://github.com">
   <img src="https://shields.io" />
 </a>
-<a href="https://linkedin.com">
+<a href="https://www.linkedin.com">
   <img src="https://shields.io" />
 </a>
 <a href="mailto:mousumi.routray29@gmail.com">
@@ -23,7 +30,7 @@
 ```yaml
 name: Mousumi Routray
 role: DevOps & Cloud Engineer | Python Full Stack Developer
-location: India 🇮🇳
+location: Surat, India 🇮🇳
 expertise:
   - Cloud Architecture & Provisioning (AWS, Terraform)
   - Configuration Management & Automation (Ansible, Linux)
@@ -86,4 +93,5 @@ current_focus: Building scalable, automated, and fault-tolerant cloud infrastruc
 
 </div>
 
+<!-- Bottom Wave Banner -->
 <img width="100%" src="https://vercel.app" />
