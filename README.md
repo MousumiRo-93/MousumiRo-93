@@ -1,27 +1,18 @@
-<!-- Top Wave Banner -->
-<img width="100%" src="https://vercel.app" />
-
 <div align="center">
 
-<!-- Animated Typing Text -->
-<a href="https://github.com">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</a>
+# 👋 Hi, I'm Mousumi Routray
+### 🚀 DevOps & Cloud Engineer | Python Full Stack Developer
+📍 **Surat, India** | ☁️ **AWS** • 🐧 **Linux** • 🐳 **Docker** • ☸️ **Kubernetes** • 🏗️ **Terraform** • ⚙️ **Ansible** • 🔄 **Jenkins** • 🐍 **Python**
 
-<br/>
-
-<!-- Social Connect Badges -->
-<a href="https://github.com">
-  <img src="https://shields.io" />
-</a>
-<a href="https://www.linkedin.com">
-  <img src="https://shields.io" />
-</a>
-<a href="mailto:mousumi.routray29@gmail.com">
-  <img src="https://shields.io" />
-</a>
+[![GitHub](https://github.com)](https://github.com) • **Email:** `mousumi.routray29@gmail.com`
 
 </div>
+
+---
+
+> [!TIP]
+> **✨ Welcome to My DevOps Universe!**  
+> *Automating Infrastructure • Building CI/CD Pipelines • Orchestrating Cloud-Native Applications*
 
 ---
 
@@ -30,68 +21,59 @@
 ```yaml
 name: Mousumi Routray
 role: DevOps & Cloud Engineer | Python Full Stack Developer
-location: Surat, India 🇮🇳
+location: Surat, Gujarat, India 🇮🇳
 expertise:
   - Cloud Architecture & Provisioning (AWS, Terraform)
-  - Configuration Management & Automation (Ansible, Linux)
+  - Configuration Management & Automation (Ansible, Linux RHEL)
   - CI/CD Pipelines & Version Control (Jenkins, Git, GitHub)
   - Containerization & Orchestration (Docker, Kubernetes)
-  - Backend & API Development (Python, Django, FastAPI)
+  - Backend & REST API Development (Python, Django, FastAPI)
 current_focus: Building scalable, automated, and fault-tolerant cloud infrastructure 🚀
 ```
 
 ---
 
-### 🛠️ Tech Stack & DevOps Arsenal
+### 🛠️ Technical Skills & DevOps Arsenal
 
-<div align="center">
-
-**☁️ Cloud & Infrastructure as Code**  
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-
-**⚙️ Automation, CI/CD & Version Control**  
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-
-**🐳 Containers & Orchestration**  
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-
-**🐧 Operating System, Programming & Database**  
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-
-</div>
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **☁️ Cloud Platform** | `AWS EC2` `S3` `IAM` `VPC` `EBS` |
+| **🏗️ Infrastructure as Code (IaC)** | `Terraform` |
+| **⚙️ Configuration Management** | `Ansible` |
+| **🔄 CI/CD & Version Control** | `Jenkins` `Git` `GitHub` |
+| **🐳 Containers & Orchestration** | `Docker` `Docker Compose` `Kubernetes` |
+| **🐧 Operating Systems** | `Linux (RHEL / Ubuntu)` `Shell Scripting` |
+| **🐍 Programming & Backend** | `Python` `Django` `Django REST Framework` `FastAPI` |
+| **🗄️ Database** | `MySQL` |
 
 ---
 
 ### 📂 Featured DevOps & Cloud Projects
 
-| Project | Tech Stack | Description |
+| Project | Tech Stack | Key Highlights |
 | :--- | :--- | :--- |
-| ☁️ **[AWS Cloud Projects](https://github.com)** | `AWS EC2` `VPC` `S3` `IAM` | Hands-on cloud architecture, secure networking, and deployment documentation. |
+| ☁️ **[AWS Cloud Projects](https://github.com)** | `AWS EC2` `VPC` `S3` `IAM` | Hands-on cloud architecture, secure VPC networking, and deployment guides. |
 | 🏗️ **Terraform Infrastructure** | `Terraform` `AWS` `Git` | Automated provisioning of EC2 instances, VPCs, and Security Groups using IaC. |
-| 🤖 **Ansible Server Automation** | `Ansible` `Linux (RHEL)` | Automated multi-node configuration, web server setup, and patch management. |
-| 🔄 **Jenkins CI/CD Pipeline** | `Jenkins` `Docker` `GitHub` | Automated build, test, and container deployment pipeline triggered via Git webhooks. |
+| 🤖 **Ansible Server Automation** | `Ansible` `Linux (RHEL)` | Automated multi-node server configuration, web setup, and patch management. |
+| 🔄 **Jenkins CI/CD Pipeline** | `Jenkins` `Docker` `GitHub` | Automated build, test, and container deployment pipeline via Git webhooks. |
 | ☸️ **Kubernetes Microservices** | `Kubernetes` `Docker` | Multi-pod application deployment with Services, ConfigMaps, and auto-healing. |
-| 🐍 **Python REST API** | `Python` `FastAPI` `MySQL` | High-performance backend RESTful service containerized with Docker. |
+| 🐍 **Python REST API Service** | `Python` `FastAPI` `MySQL` | High-performance backend RESTful API containerized with Docker. |
 
 ---
 
-### 📊 GitHub Analytics
+### 📚 Currently Exploring & Building
+
+- 🔹 **Advanced Kubernetes:** Ingress Controllers, Helm Charts, and Cluster Monitoring.
+- 🔹 **End-to-End DevOps Automation:** Integrating Terraform + Ansible + Jenkins + Docker in a single workflow.
+- 🔹 **Cloud Security & Networking:** Designing production-ready multi-tier AWS architectures.
+
+---
 
 <div align="center">
 
-<img height="165em" src="https://vercel.app" />
-<img height="165em" src="https://vercel.app" />
+### 📫 Let's Connect!
+**GitHub:** [https://github.com](https://github.com) | **Email:** `mousumi.routray29@gmail.com`
+
+**✨ Learning Every Day | Automating Every Day | Growing Every Day ✨**
 
 </div>
-
-<!-- Bottom Wave Banner -->
-<img width="100%" src="https://vercel.app" />
