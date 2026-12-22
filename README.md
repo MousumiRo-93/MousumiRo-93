@@ -1,20 +1,13 @@
-<!-- Top Wave Banner -->
-<img width="100%" src="https://vercel.app" />
-
 <div align="center">
 
-<!-- Animated Typing Text -->
-<a href="https://github.com">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</a>
+<img width="100%" src="https://vercel.app" />
 
 <br/>
 
-<!-- Social Connect Badges -->
 <a href="https://github.com">
   <img src="https://shields.io" />
 </a>
-<a href="https://www.linkedin.com">
+<a href="https://linkedin.com">
   <img src="https://shields.io" />
 </a>
 <a href="mailto:mousumi.routray29@gmail.com">
@@ -47,25 +40,25 @@ current_focus: Building scalable, automated, and fault-tolerant cloud infrastruc
 <div align="center">
 
 **☁️ Cloud & Infrastructure as Code**  
-![AWS](https://shields.io)
-![Terraform](https://shields.io)
+<img src="https://shields.io" />
+<img src="https://shields.io" />
 
 **⚙️ Automation, CI/CD & Version Control**  
-![Ansible](https://shields.io)
-![Jenkins](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
 
 **🐳 Containers & Orchestration**  
-![Docker](https://shields.io)
-![Kubernetes](https://shields.io)
+<img src="https://shields.io" />
+<img src="https://shields.io" />
 
 **🐧 Operating System, Programming & Database**  
-![Linux](https://shields.io)
-![Python](https://shields.io)
-![Django](https://shields.io)
-![FastAPI](https://shields.io)
-![MySQL](https://shields.io)
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
 
 </div>
 
@@ -93,5 +86,4 @@ current_focus: Building scalable, automated, and fault-tolerant cloud infrastruc
 
 </div>
 
-<!-- Bottom Wave Banner -->
 <img width="100%" src="https://vercel.app" />
